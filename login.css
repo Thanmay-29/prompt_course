@@ -1,0 +1,145 @@
+/* ---------------- GLOBAL ---------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: black;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ---------------- CONTAINER ---------------- */
+.container {
+    width: 92%;
+    height: 88vh;
+    display: flex;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+/* ---------------- LEFT SECTION ---------------- */
+.left-box {
+    width: 50%;
+}
+
+.left-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ---------------- RIGHT SECTION ---------------- */
+.right-box {
+    width: 50%;
+    background: white;
+    padding: 60px 80px;         /* increased padding for better spacing */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-radius: 0 25px 25px 0;
+}
+
+/* LOGO TITLE */
+.project-title {
+    font-size: 32px;           /* BIGGER */
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* MAIN TITLE */
+.welcome {
+    font-size: 42px;           /* MUCH BIGGER */
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* SUBTITLE */
+.desc {
+    font-size: 18px;           /* bigger */
+    color: gray;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* LABELS */
+label {
+    font-size: 19px;           /* increased */
+    margin-bottom: 7px;
+    display: block;
+    font-weight: 500;
+}
+
+/* INPUTS */
+input {
+    width: 100%;
+    padding: 17px;             /* increased height */
+    font-size: 18px;           /* bigger text */
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 22px;
+}
+
+/* REMEMBER & FORGOT PASSWORD */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 17px;           /* bigger */
+    margin-bottom: 25px;
+}
+
+.forgot {
+    color: #4B64E0;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+/* SIGN IN BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 18px;             /* increased */
+    background: black;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    font-size: 22px;           /* BIG BUTTON TEXT */
+    cursor: pointer;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* GOOGLE SIGN IN BUTTON */
+.google-btn {
+    width: 100%;
+    padding: 18px;
+    border-radius: 12px;
+    border: 2px solid black;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* SIGN UP TEXT */
+.signup-text {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 18px;           /* increased */
+    font-weight: 500;
+}
+
+.signup-text a {
+    text-decoration: none;
+    color: #4B64E0;
+    font-weight: 700;
+}
